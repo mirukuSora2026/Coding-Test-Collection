@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 4.4)
-project(Rust)
+project(CodingTestProblems)
 
 set(CMAKE_CXX_STANDARD 20)
 
-add_executable(Rust src/main.cpp)
+add_executable(CodingTestProblems src/main.cpp)
