@@ -49,6 +49,10 @@ impl Solution {
     }
 }
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     println!("{}", Solution::longest_common_prefix(
         vec!["flower".to_string(), "flow".to_string(), "flight".to_string()]
