@@ -23,6 +23,10 @@ impl Solution {
     }
 }
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     println!("{:?}", Solution::is_valid("()".to_string()));
     println!("{:?}", Solution::is_valid("()[]{}".to_string()));
