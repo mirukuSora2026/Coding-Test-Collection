@@ -2,6 +2,10 @@
 
 use std::io;
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     let mut loc:Vec<i32> = Vec::new();
 
