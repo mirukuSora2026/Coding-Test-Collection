@@ -39,6 +39,10 @@ impl Solution {
     }
 }
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     println!("{}", Solution::is_palindrome(121));
     println!("{}", Solution::is_palindrome(10));
