@@ -24,10 +24,12 @@ impl Solution {
         let mut li1_val = list1.as_ref();
         let mut li2_val = list2.as_ref();
 
-        
-
         res
     }
+}
+
+pub fn test() {
+    main();
 }
 
 fn main() {}
