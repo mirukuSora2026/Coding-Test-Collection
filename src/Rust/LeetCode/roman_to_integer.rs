@@ -50,6 +50,10 @@ impl Solution {
     }
 }
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     println!("{:?}", Solution::roman_to_int("III".to_string())); // 3
     println!("{:?}", Solution::roman_to_int("LVIII".to_string())); // 58
