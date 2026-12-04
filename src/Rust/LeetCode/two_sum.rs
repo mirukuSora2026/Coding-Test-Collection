@@ -1,6 +1,6 @@
 struct Solution;
 
-todo!(Hash Map으로 풀어보기!);
+// TODO: Hash Map으로 풀어보기!
 
 impl Solution {
     pub fn two_sum(nums: Vec<i32>, target: i32) -> Vec<i32> {
@@ -17,6 +17,10 @@ impl Solution {
         }
         return res;
     }
+}
+
+pub fn test() {
+    main();
 }
 
 fn main() {
