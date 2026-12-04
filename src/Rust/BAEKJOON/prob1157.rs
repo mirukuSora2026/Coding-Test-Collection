@@ -1,8 +1,11 @@
 //! 단어 공부 - 1157
 
-use std::cmp::max;
 use std::io;
 use std::collections::HashMap;
+
+pub fn test() {
+    main();
+}
 
 fn main() {
     let mut inp = String::new();
