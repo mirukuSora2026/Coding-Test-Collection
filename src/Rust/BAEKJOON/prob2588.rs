@@ -3,6 +3,10 @@
 use std::io;
 use std::io::Read;
 
+pub fn test() {
+    main();
+}
+
 fn main() {
     let mut input = String::new();
 
