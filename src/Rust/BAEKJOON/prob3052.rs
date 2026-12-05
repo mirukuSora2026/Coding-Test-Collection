@@ -17,8 +17,8 @@ fn main() {
 
     for i in values {
         let val = i % 42;
-
         if !res.contains(&val) { res.push(val) }
+        // contains는 &로 참조해야한다.
     }
 
     println!("{}", res.len())
