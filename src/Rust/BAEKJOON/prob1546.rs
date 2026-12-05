@@ -17,6 +17,11 @@ fn main() {
     let times = scores[0];
     scores.remove(0);
     let max = scores.iter().max().copied().unwrap() as f64;
+    // iter()는 &i32를 반환하므로 max()의 결과는 Option<&i32>이다.
+    // copied()로 Option<i32>로 변환한 뒤,
+    // unwrap()으로 i32를 꺼내야 as f64 형변환이 가능하다.
+    // copied()는 역참조(*)와 같다.
+
     let mut sum = 0.0;
 
     for i in 0..times {
