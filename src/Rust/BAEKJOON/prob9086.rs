@@ -17,7 +17,8 @@ fn main() {
         let str = iter.next().unwrap().to_string();
         if str.len() == 1 { println!("{}{}", str, str) }
         else {
-            println!("{}{}", str.chars().nth(0).unwrap(), str.chars().nth(str.len() - 1).unwrap())
+            println!("{}{}", str.chars().nth(0).unwrap(), 
+                             str.chars().nth(str.len() - 1).unwrap())
         }
     }
 }
