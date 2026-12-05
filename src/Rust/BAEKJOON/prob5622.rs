@@ -13,6 +13,7 @@ fn main() {
 
     for i in inp.trim().chars() {
         let c = match i {
+            // 러스트에서는 match문에 .. 연산자를 글자로 사용할 수 있다.
             'A'..='C' => 3,
             'D'..='F' => 4,
             'G'..='I' => 5,
