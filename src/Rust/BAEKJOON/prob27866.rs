@@ -13,5 +13,7 @@ fn main() {
     let mut iter = inp.split_whitespace();
     let source = iter.next().unwrap().to_string();
 
-    println!("{}", source.chars().nth(iter.next().unwrap().parse::<usize>().unwrap() -1).unwrap());
+    println!("{}", source.chars().nth(iter
+        .next().unwrap().parse::<usize>()
+        .unwrap() -1).unwrap());
 }
