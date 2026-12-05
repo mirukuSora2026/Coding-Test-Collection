@@ -10,7 +10,7 @@ pub fn test() {
 fn main() {
     let mut inp = String::new();
     io::stdin().read_to_string(&mut inp).unwrap();
-    let mut iter: Vec<i32> = inp.split_whitespace()
+    let iter: Vec<i32> = inp.split_whitespace()
         .map(|s| s.parse::<i32>().unwrap())
         .collect();
 
