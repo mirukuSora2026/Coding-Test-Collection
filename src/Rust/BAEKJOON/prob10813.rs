@@ -25,6 +25,8 @@ fn main() {
         let a: i32 = (iter.next().unwrap().parse::<i32>().unwrap() - 1);
         let b: i32 = (iter.next().unwrap().parse::<i32>().unwrap() - 1);
         res.swap(a as usize, b as usize);
+        // swap(인덱스 위치1, 인덱스 위치2)를 하면,
+        // 서로의 값을 바꿀 수 있다.
     }
 
     for i in 0..n {
