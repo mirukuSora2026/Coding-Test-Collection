@@ -11,4 +11,5 @@ fn main() {
     io::stdin().read_line(&mut inp).unwrap();
 
     println!("{}", inp.trim().len())
+    // trim() 없으면 끝에 안보이는 문자까지 인식해버린다.
 }
