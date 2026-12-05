@@ -59,3 +59,6 @@ pub mod prob25083;
 pub mod prob25304;
 pub mod prob25314;
 pub mod prob27866;
+mod prob2501;
+mod prob5086;
+mod prob2566;
