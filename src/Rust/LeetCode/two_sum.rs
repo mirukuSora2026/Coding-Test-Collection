@@ -18,14 +18,3 @@ impl Solution {
         return res;
     }
 }
-
-pub fn test() {
-    main();
-}
-
-fn main() {
-    let nums: Vec<i32> = vec![2, 7, 11, 15];
-    let target: i32 = 9;
-
-    println!("{:?}", Solution::two_sum(nums, target));
-}
